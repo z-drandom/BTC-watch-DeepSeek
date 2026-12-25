@@ -867,10 +867,35 @@ function aggregateStock(rows,tf,unit){
  }
  return [...result.values()]
 }
+let equitiesCache=null
+async function loadEquitiesJson(){
+ if(equitiesCache)return equitiesCache
+ try{
+  const res=await getJson('./equities.json?v='+Math.floor(Date.now()/300000),6000)
+  if(res&&res.quotes)equitiesCache=res.quotes
+ }catch{}
+ return equitiesCache
+}
+async function fetchFinnhubLive(symbol){
+ const fk=qs.get('finnhub')||localStorage.getItem('finnhubKey')||''
+ if(!fk)return null
+ try{
+  const d=await getJson('https://finnhub.io/api/v1/quote?symbol='+symbol+'&token='+encodeURIComponent(fk),4000)
+  if(d&&d.c>0&&d.t)return {price:d.c,stamp:d.t}
+ }catch{}
+ return null
+}
 async function equityBars(tf){
  if(tf==='1s')return []
  const unit=tfToSec(tf)<300?'1m':tfToSec(tf)<3600?'5m':tfToSec(tf)<86400?'1h':'1d'
  if(!priceCache.has(unit))priceCache.set(unit,(async()=>{
+  const eq=await loadEquitiesJson()
+  const base=(eq&&eq[sym+unit])?structuredClone(eq[sym+unit]):null
+  const fh=await fetchFinnhubLive(sym)
+  if(base&&base.bars&&base.bars.length){
+   if(fh){base.price=fh.price;base.stamp=fh.stamp;base.online=true}
+   return base
+  }
   try{
    const range={'1m':'5d','5m':'60d','1h':'6mo','1d':'10y'}[unit]
    const response=await getJson('https://query1.finance.yahoo.com/v8/finance/chart/'+sym+'?interval='+unit+'&range='+range,5500)
@@ -887,7 +912,7 @@ async function equityBars(tf){
   livePrice=data.price
   byId('lp').textContent=livePrice.toFixed(2)
   byId('pc').textContent=''
-  byId('fresh').textContent=(data.online?'美股延迟 ':'美股快照 ')+clock(data.stamp*1000)
+  byId('fresh').textContent=(data.online?'美股实时 ':'美股同步 ')+clock(data.stamp*1000)
  }
  const list=aggregateStock(data.bars,tf,unit);list.snapshot=!data.online;list.quoteAt=data.stamp;return list
 }
