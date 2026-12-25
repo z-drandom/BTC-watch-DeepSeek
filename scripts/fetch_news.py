@@ -200,8 +200,31 @@ def fetch_farside_etf(cutoff_ms: int) -> list[dict]:
         return []
 
 
+def has_zh(text: str) -> bool:
+    return bool(re.search(r"[\u4e00-\u9fff]", text or ""))
+
+
+def translate_to_zh(text: str) -> str:
+    """免费兜底翻译：将非中文新闻标题/摘要转为简体中文"""
+    text = (text or "").strip()
+    if not text or has_zh(text):
+        return text
+    try:
+        import urllib.parse
+        url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q=" + urllib.parse.quote(text[:450])
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=8) as r:
+            res = json.loads(r.read().decode("utf-8"))
+        out = "".join(seg[0] for seg in res[0] if seg and seg[0]).strip()
+        if out:
+            return out
+    except Exception as e:
+        print(f"[WARN] 兜底翻译失败: {e}")
+    return text
+
+
 def rule_score(item: dict) -> dict:
-    """路径 B：纯规则引擎"""
+    """路径 B：纯规则引擎（保证输出中文）"""
     blob = f"{item['raw_title']} {item['raw_desc']}".lower()
     rel = item["reliability"]
     tier = item["tier"]
@@ -233,9 +256,10 @@ def rule_score(item: dict) -> dict:
     score = round((imp * 0.52 + impact * 0.48) * rel / 100)
     bias_txt = "偏多" if bias == 1 else ("偏空" if bias == -1 else "方向未明")
 
-    title_zh = item["raw_title"][:90]
+    title_zh = translate_to_zh(item["raw_title"])[:60]
     label = title_zh[:18]
-    summary = item["raw_desc"][:110] if item["raw_desc"] else f"来源：{item['source']}。"
+    raw_desc_zh = translate_to_zh(item["raw_desc"]) if item["raw_desc"] else ""
+    summary = raw_desc_zh[:120] if raw_desc_zh else f"来源：{item['source']}。"
     return {
         "title": title_zh,
         "label": label,
@@ -249,7 +273,7 @@ def rule_score(item: dict) -> dict:
 
 
 def call_llm_batch(items: list[dict]) -> list[dict] | None:
-    """路径 A：优先调用 Gemini API 或 DeepSeek API"""
+    """路径 A：优先调用 Gemini API 或 DeepSeek API（强制纯简体中文输出）"""
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
     deepseek_key = os.environ.get("DEEPSEEK_API_KEY", "").strip()
     if not gemini_key and not deepseek_key:
@@ -261,16 +285,18 @@ def call_llm_batch(items: list[dict]) -> list[dict] | None:
         for i, it in enumerate(items)
     ]
     prompt = (
-        "你是专业的 BTC 与宏观金融新闻分析师。请对以下新闻逐条输出严格 JSON 数组，不要输出多余文字。\n"
-        "每个元素必须包含字段：\n"
+        "你是专业的 BTC 与宏观金融新闻分析师。无论输入新闻是哪种语言，所有输出字段（title、label、summary、reason）"
+        "必须全部使用简体中文（除 BTC、ETF、SEC、CPI、Fed、OPEC 等常见金融缩写外，禁止保留英文句子）。\n"
+        "请严格输出一个 JSON 对象，格式为 {\"items\": [...]}，不要输出任何额外解释。\n"
+        "items 数组中每个元素必须包含字段：\n"
         "- idx: 整数，对应输入序号\n"
-        "- title: 精炼准确的中文新闻标题（不超过32字）\n"
-        "- label: 超短图上标签（不超过12字）\n"
-        "- summary: 中文一句式核心摘要（不超过60字）\n"
+        "- title: 精炼准确的简体中文新闻标题（不超过32字）\n"
+        "- label: 超短中文图上标签（不超过12字）\n"
+        "- summary: 简体中文一句式核心摘要（不超过60字）\n"
         "- bias: 1(对BTC偏多)、-1(对BTC偏空) 或 0(中性/方向未明)\n"
         "- importance: 0-100 整数（事件本身重要度）\n"
         "- impact: 0-100 整数（对BTC价格潜在影响）\n"
-        "- reason: 简短中文判断依据（不超过30字）\n\n"
+        "- reason: 简短简体中文判断依据（不超过30字）\n\n"
         f"输入新闻：\n{json.dumps(payload_items, ensure_ascii=False)}"
     )
 
@@ -310,9 +336,11 @@ def call_llm_batch(items: list[dict]) -> list[dict] | None:
 
         parsed = json.loads(text)
         if isinstance(parsed, dict):
-            parsed = parsed.get("items") or parsed.get("data") or list(parsed.values())[0]
+            parsed = parsed.get("items") or parsed.get("data") or next((v for v in parsed.values() if isinstance(v, list)), None)
         if isinstance(parsed, list):
+            print(f"[INFO] 大模型成功研判 {len(parsed)} 条新闻。")
             return parsed
+        print(f"[WARN] 大模型返回格式非列表: {str(parsed)[:120]}")
     except Exception as e:
         print(f"[WARN] 大模型调用失败，将自动降级为规则引擎: {e}")
     return None
@@ -411,6 +439,15 @@ def main():
         merged = sorted(new_events + old_events, key=lambda x: x["time"], reverse=True)[:MAX_EVENTS]
         existing["events"] = merged
         print(f"[INFO] 新增 {len(new_events)} 条，当前 news.json 共 {len(merged)} 条。")
+
+    # 终极中文兜底：确保 news.json 中所有呈现到网页的 title / label / summary 均为中文
+    for ev in existing.get("events", []):
+        if not has_zh(ev.get("title", "")):
+            ev["title"] = translate_to_zh(ev.get("title", ""))[:60]
+        if not has_zh(ev.get("label", "")):
+            ev["label"] = (ev.get("title") or translate_to_zh(ev.get("label", "")))[:18]
+        if not has_zh(ev.get("summary", "")):
+            ev["summary"] = translate_to_zh(ev.get("summary", ""))[:120]
 
     tz_cn = timezone(timedelta(hours=8))
     existing["updatedAt"] = datetime.now(tz_cn).isoformat(timespec="seconds")

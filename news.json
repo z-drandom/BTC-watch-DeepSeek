@@ -1,10 +1,25 @@
 {
-  "updatedAt": "2026-12-25T22:59:49+08:00",
+  "updatedAt": "2026-12-25T23:11:53+08:00",
   "events": [
     {
-      "title": "Here’s what happened in crypto today",
-      "label": "Here’s what happen",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitco",
+      "title": "加密DAT公司2026年迎考验与模式转型",
+      "label": "DAT模式承压",
+      "summary": "上市公司2026年继续增持加密资产，但市场抛售令持仓价值缩水，商业模式面临重估。",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+      "kind": "媒体RSS",
+      "time": 1798210863000,
+      "bias": -1,
+      "score": 40,
+      "importance": 65,
+      "reliability": 72,
+      "impact": 45,
+      "reason": "DAT持仓缩水削弱买盘叙事，偏空 [双路一致]"
+    },
+    {
+      "title": "这是今天加密货币领域发生的事情",
+      "label": "这是今天加密货币领域发生的事情",
+      "summary": "需要知道今天加密货币领域发生了什么吗？以下是影响比特币的每日趋势和事件的最新消息",
       "source": "Cointelegraph",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "kind": "媒体RSS",
@@ -17,9 +32,9 @@
       "reason": "加密行业动态 · Cointelegraph · 方向未明 [规则引擎]"
     },
     {
-      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "label": "Coinbase confirms ",
-      "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain ",
+      "title": "Coinbase 确认圣诞节期间发生漏洞，称用户资金安全",
+      "label": "Coinbase 确认圣诞节期间发生",
+      "summary": "Coinbase 表示，存款处理漏洞导致企业现金被盗，但表示攻击者并未获利",
       "source": "Cointelegraph",
       "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "kind": "媒体RSS",
@@ -32,9 +47,24 @@
       "reason": "加密行业动态 · Cointelegraph · 偏空 [规则引擎]"
     },
     {
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "label": "Bitcoin taps $50K ",
-      "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January ",
+      "title": "伊朗称协助中国船只通过霍尔木兹海峡",
+      "label": "霍尔木兹通航",
+      "summary": "伊朗表示已协助中国船只通过霍尔木兹海峡，地缘紧张局势出现缓和迹象。",
+      "source": "沙特官媒聚合",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNODB1RVJ1aVZSb2hELWdSczBjOWdSX2ZvLXRZdE50NEJhREhMa19oVVZmYzRzMi1yS1BobllBZnlFc1RaeWJFRlpXRmU0NmZIaVphVUpCMUMtaHdZSDdITDRVTloyZjhnM21IY3ZCY0RjYVYyZ1lVZVNPNFJmMzlyMUFJZGF0Y0w3T1MzNk9ZMHhhQ0FUVi03NVBPd0Q5T0VfdlRTRGNB?oc=5",
+      "kind": "官媒RSS",
+      "time": 1798199789000,
+      "bias": 0,
+      "score": 37,
+      "importance": 55,
+      "reliability": 85,
+      "impact": 30,
+      "reason": "地缘风险缓和但方向未明，中性 [双路一致]"
+    },
+    {
+      "title": "随着圣诞老人集会的举行，比特币两周内首次突破 5 万美元",
+      "label": "随着圣诞老人集会的举行，比特币两周内",
+      "summary": "比特币在圣诞节当天攀升至 12 月 10 日以来的最高水平，但 1 月份可能出现“死亡交叉”",
       "source": "Cointelegraph",
       "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "kind": "媒体RSS",
@@ -47,9 +77,9 @@
       "reason": "加密行业动态 · Cointelegraph · 方向未明 [规则引擎]"
     },
     {
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "label": "Bitcoin ETFs draw ",
-      "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors",
+      "title": "比特币 ETF 在平安夜吸纳 2.82 亿美元，扭转了每周资金流出的局面",
+      "label": "比特币 ETF 在平安夜吸纳 2.8",
+      "summary": "美国现货比特币 ETF 在假期结束后的交易周结束时净流入 760 万美元",
       "source": "Cointelegraph",
       "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "kind": "媒体RSS",
@@ -62,9 +92,9 @@
       "reason": "加密行业动态 · Cointelegraph · 偏多 [规则引擎]"
     },
     {
-      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuter",
-      "label": "Wall St Week Ahead",
-      "summary": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year Reuters",
+      "title": "华尔街未来一周投资者关注美联储会议纪要以结束今年动荡的美国股市 - 路透",
+      "label": "华尔街未来一周投资者关注美联储会议纪",
+      "summary": "华尔街未来一周投资者关注美联储会议纪要以结束今年动荡的美国股市 路透",
       "source": "路透社",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
       "kind": "媒体RSS",
@@ -77,9 +107,9 @@
       "reason": "加密行业动态 · 路透社 · 方向未明 [规则引擎]"
     },
     {
-      "title": "6 of the biggest crypto security questions this year",
-      "label": "6 of the biggest c",
-      "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ min",
+      "title": "今年最大的 6 个加密货币安全问题",
+      "label": "今年最大的 6 个加密货币安全问题",
+      "summary": "今年，价值超过 90 亿美元的加密货币被盗，我们向安全专家询问有关持有者最低限额的紧迫问题",
       "source": "Cointelegraph",
       "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "kind": "媒体RSS",
@@ -92,9 +122,9 @@
       "reason": "加密行业动态 · Cointelegraph · 偏空 [规则引擎]"
     },
     {
-      "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes - ",
-      "label": "Core inflation in ",
-      "summary": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes Reuters",
+      "title": "日本首都核心通胀触及1-1/2年高位，为日本央行进一步加息奠定了基础 -",
+      "label": "日本首都核心通胀触及1-1/2年高位",
+      "summary": "日本首都核心通胀创1-1/2年新高，为日本央行进一步加息奠定了基础 - 路透中文网",
       "source": "路透社",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5",
       "kind": "媒体RSS",
@@ -107,9 +137,9 @@
       "reason": "加密行业动态 · 路透社 · 偏空 [规则引擎]"
     },
     {
-      "title": "Five killed in Iraq militia incident, cause disputed - Arab News",
-      "label": "Five killed in Ira",
-      "summary": "Five killed in Iraq militia incident, cause disputed Arab News",
+      "title": "伊拉克民兵事件造成五人死亡，原因有争议 - 阿拉伯新闻",
+      "label": "伊拉克民兵事件造成五人死亡，原因有争",
+      "summary": "伊拉克民兵事件造成五人死亡，原因有争议",
       "source": "沙特官媒聚合",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGpGVnhhelR0T1RKQnNJN0lEMVQ2QTBkMXlMaDZPbTZZcG9GdU4xVEJmX05RU2xyd2l5bjkzeW9pOEQ1NE1kdmZpOHpIaHpBXzYyLUJjWTl5OVlMamZDc3RfREZFWG9YWXJnX1hrUnJJV2xtb1VIUGdhNzV6YjlydWpBTFZZWFcwNC0wSmJBZzhyREVqZVlackhhVkg?oc=5",
       "kind": "官媒RSS",
@@ -122,9 +152,9 @@
       "reason": "官媒宏观与跨市场 · 沙特官媒聚合 · 方向未明 [规则引擎]"
     },
     {
-      "title": "Iraq says tanker attacks have caused more than $700 million in damage - Arab News",
-      "label": "Iraq says tanker a",
-      "summary": "Iraq says tanker attacks have caused more than $700 million in damage Arab News",
+      "title": "伊拉克称油轮袭击已造成超过 7 亿美元的损失 - 阿拉伯新闻",
+      "label": "伊拉克称油轮袭击已造成超过 7 亿美",
+      "summary": "伊拉克称油轮袭击已造成超过 7 亿美元的损失",
       "source": "沙特官媒聚合",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYkNtaXVSb0NSOVY3YU9sQ3p4WFR4aGN5TUx1NlZTSEZWZWc1V1V4OVppdVYySTE1YktSR19wNUpjWFlJZjkyMWZ0ZXpMMi01bXNWLWlpOGRUWUpKR0pmNV91VlNYalZ1VVc3cGFla2Y0ekV1allpdm4zUnhBMmd5c1ZyWk5RY05jclJ3Nl9ralhXYXFwNG1kSWFQYU5hVVdFejBFMlZrTGl1cTMtX0E2dUNPMA?oc=5",
       "kind": "官媒RSS",
@@ -152,9 +182,9 @@
       "reason": "ETF 资金动向 · Farside ETF明细 · 偏多 [规则引擎]"
     },
     {
-      "title": "No precious metals market report on Friday, Dec 25 - Reuters",
-      "label": "No precious metals",
-      "summary": "No precious metals market report on Friday, Dec 25 Reuters",
+      "title": "12 月 25 日星期五无贵金属市场报告 - 路透",
+      "label": "12 月 25 日星期五无贵金属市场",
+      "summary": "12月25日周五无贵金属市场报告 路透",
       "source": "路透社",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
       "kind": "媒体RSS",
@@ -167,9 +197,9 @@
       "reason": "加密行业动态 · 路透社 · 方向未明 [规则引擎]"
     },
     {
-      "title": "2026 Year in Review: How Syria navigated the challenges of national unity and postwar reco",
-      "label": "2026 Year in Revie",
-      "summary": "2026 Year in Review: How Syria navigated the challenges of national unity and postwar recovery Arab News",
+      "title": "2026 年回顾：叙利亚如何应对民族团结和战后重建的挑战",
+      "label": "2026 年回顾：叙利亚如何应对民族",
+      "summary": "2026 年回顾：叙利亚如何应对民族团结和战后恢复的挑战",
       "source": "沙特官媒聚合",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOG1qVkptcGFiY3B0WmZjYnkzWnhmWG90eUdxZVBVbUpZNlM5SkFrZUFEbGZyQVR2WjRIZFZDN2FNTVFtVzdIN1NxSVdsZ2lWbFEyYjhBMXhqR29Yem5GeDA0SUVaOG93S0p1dWxPajg1YWg0alZ6a2g1d3R1em0yYzlQdndMLXRXOUtCTGhlNm55RF9LTDF6em1Sb0JsQTNXc1c5ZUlITnlOYWMyOG9MZVNxUkM3M0NoVm9wa2QwZFNBdVd4Z281aWN1VXVYYmRNX3laSA?oc=5",
       "kind": "官媒RSS",
@@ -182,9 +212,9 @@
       "reason": "官媒宏观与跨市场 · 沙特官媒聚合 · 偏空 [规则引擎]"
     },
     {
-      "title": "The year in data: 5 charts that show how crypto changed in 2026",
-      "label": "The year in data: ",
-      "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market reco",
+      "title": "数据之年：5 张图表展示了 2026 年加密货币的变化",
+      "label": "数据之年：5 张图表展示了 2026",
+      "summary": "追踪加密货币的最大转变，从 ETF 撤回和稳定币增长停滞到预测市场重整",
       "source": "The Block",
       "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
       "kind": "媒体RSS",
@@ -197,9 +227,9 @@
       "reason": "加密行业动态 · The Block · 方向未明 [规则引擎]"
     },
     {
-      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-      "label": "AI advances put ba",
-      "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Ethe",
+      "title": "人工智能的进步使银行的量子安全计划在 2027 年步入快车道：Danny Ryan",
+      "label": "人工智能的进步使银行的量子安全计划在",
+      "summary": "Ethe 表示，人工智能的进步正在推动银行比预期提前数年升级其安全系统",
       "source": "Cointelegraph",
       "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "kind": "媒体RSS",
@@ -212,9 +242,9 @@
       "reason": "加密行业动态 · Cointelegraph · 偏空 [规则引擎]"
     },
     {
-      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "label": "Butter Network urg",
-      "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+      "title": "由于漏洞利用造成的损失超过 300 万美元，Butter Network 敦促用户撤销代币批准",
+      "label": "由于漏洞利用造成的损失超过 300 ",
+      "summary": "涉及 Butter Network 的智能合约漏洞已从加密钱包中损失了约 320 万美元。",
       "source": "Cointelegraph",
       "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "kind": "媒体RSS",
@@ -227,9 +257,9 @@
       "reason": "加密行业动态 · Cointelegraph · 偏空 [规则引擎]"
     },
     {
-      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-      "label": "XRP and SOL domina",
-      "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+      "title": "随着 ZEC、HYPE 成为新的竞争者，XRP 和 SOL 将在 2026 年主导山寨币 ETF 流量",
+      "label": "随着 ZEC、HYPE 成为新的竞争",
+      "summary": "尽管交易历史较短，但较新的山寨币 ETF 仍显示出强劲的投资者需求。",
       "source": "The Block",
       "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
       "kind": "媒体RSS",
@@ -242,9 +272,9 @@
       "reason": "加密行业动态 · The Block · 方向未明 [规则引擎]"
     },
     {
-      "title": "One Token Is a Third of Tokenized Commodities",
-      "label": "One Token Is a Thi",
-      "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional ",
+      "title": "一个代币相当于代币化商品的三分之一",
+      "label": "一个代币相当于代币化商品的三分之一",
+      "summary": "一股，两种形式 SEC 工作人员上周开辟了一条道路，使相同的证券既可以作为传统的证券存在，也可以作为传统的证券形式存在。",
       "source": "The Block",
       "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
       "kind": "媒体RSS",
@@ -257,9 +287,9 @@
       "reason": "加密行业动态 · The Block · 方向未明 [规则引擎]"
     },
     {
-      "title": "Iran shows off drone workshops as war threat lingers - Arab News",
-      "label": "Iran shows off dro",
-      "summary": "Iran shows off drone workshops as war threat lingers Arab News",
+      "title": "战争威胁挥之不去，伊朗展示无人机研讨会 - 阿拉伯新闻",
+      "label": "战争威胁挥之不去，伊朗展示无人机研讨",
+      "summary": "战争威胁挥之不去，伊朗展示无人机研讨会",
       "source": "沙特官媒聚合",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWllaN3g1eGNUYkJxeFhUdlI0Y3ZZREdLcy1hRTBCTm9IN05TMVlUS0FleDc1ckRhLVNBMkMzSzhwVmlRVkdGLU5iVlFqQ3FvTk5TaktTX19yVVZBNVFQRl9RcTVXc0V6N09XX2QxSlRwYTJVZE5wSURERjBjM0N6SEJlTi1QTzRBM3Q2LWVQV1RZU2hQTE14aEYwMWNZZw?oc=5",
       "kind": "官媒RSS",
@@ -272,9 +302,9 @@
       "reason": "官媒宏观与跨市场 · 沙特官媒聚合 · 偏空 [规则引擎]"
     },
     {
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "label": "Bitcoin nears $50K",
-      "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand ",
+      "title": "随着全球紧张局势缓解，比特币逼近 5 万美元，但圣诞节涨势面临风险",
+      "label": "随着全球紧张局势缓解，比特币逼近 5",
+      "summary": "随着地缘政治紧张局势缓解，比特币攀升，但圣诞节期间交易活动减少且 ETF 需求疲软",
       "source": "Cointelegraph",
       "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "kind": "媒体RSS",
@@ -287,9 +317,9 @@
       "reason": "加密行业动态 · Cointelegraph · 方向未明 [规则引擎]"
     },
     {
-      "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center s",
-      "label": "Asia’s crypto regu",
-      "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts sai",
+      "title": "随着稳定币成为焦点，亚洲加密货币监管将于 2026 年进入成熟新阶段",
+      "label": "随着稳定币成为焦点，亚洲加密货币监管",
+      "summary": "专家表示，亚洲主要市场的监管进展为更广泛的机构采用铺平了道路",
       "source": "The Block",
       "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
       "kind": "媒体RSS",
@@ -877,36 +907,6 @@
       "reliability": 60,
       "impact": 72,
       "reason": "美国利率 · 待复核来源 · 政策路径影响融资成本 · 偏空"
-    },
-    {
-      "title": "币安BTC现货主动卖出额超过主动买入额6226万USDT",
-      "label": "币安净主动卖出6226万",
-      "summary": "主动买卖差从前一天的正839万转为负6226万USDT，BTC同期跌3.00%。这里只统计币安BTC/USDT已成交订单。",
-      "source": "币安现货",
-      "link": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=150",
-      "kind": "日线截止",
-      "time": 1797897599000,
-      "bias": -1,
-      "score": 28,
-      "importance": 52,
-      "reliability": 60,
-      "impact": 42,
-      "reason": "资金动向 · 待复核来源 · 币安净主动卖出6226万 · 偏空"
-    },
-    {
-      "title": "纳指连续四天收涨，BTC未跟涨",
-      "label": "纳指涨0.52%币价背离",
-      "summary": "纳指综合收于25017.28点。按周五到周一美股收盘同步比较，BTC回落2.11%，科技股回暖未带动BTC。",
-      "source": "路透社",
-      "link": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/",
-      "kind": "美股收盘",
-      "time": 1797886800000,
-      "bias": -1,
-      "score": 42,
-      "importance": 52,
-      "reliability": 90,
-      "impact": 42,
-      "reason": "跨市场 · 财经来源 · 纳指涨0.52%币价背离 · 偏空"
     }
   ],
   "macro": {
