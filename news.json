@@ -1,0 +1,414 @@
+{
+  "updatedAt": "2026-12-23T09:06:26+08:00",
+  "events": [
+    {
+      "title": "1月加息概率升至83.8%",
+      "label": "1月加息概率83.8%",
+      "summary": "FXStreet 转引 CME FedWatch。加息预期偏紧，可能压制风险偏好。时间为媒体报道时间。",
+      "source": "FXStreet · CME FedWatch",
+      "link": "https://www.gomarkets.com/en/fxstreet-news/us-dollar-index-softens-below-106-50-as-traders-await-us-pce-inflation-release-65f981781e30",
+      "kind": "媒体发布时间",
+      "time": 1797821880000,
+      "bias": -1,
+      "score": 44,
+      "importance": 76,
+      "reliability": 60,
+      "impact": 72,
+      "reason": "美国利率 · 待复核来源 · 政策路径影响融资成本 · 偏空"
+    },
+    {
+      "title": "沙特确认吉赞港遇袭，1死2伤",
+      "label": "吉赞港遇袭1死2伤",
+      "summary": "沙特能源部门确认周日码头遇袭。沙特主导的联军指向胡塞武装，能源部门未点名。红海运输风险可能推升油价和通胀预期，布油当天收涨0.66%，尚无停产规模可核。",
+      "source": "路透社",
+      "link": "https://www.reuters.com/world/saudi-arabia-says-one-killed-two-wounded-attack-jazan-port-2026-12-21/",
+      "kind": "媒体发稿",
+      "time": 1797844577000,
+      "bias": -1,
+      "score": 42,
+      "importance": 52,
+      "reliability": 90,
+      "impact": 42,
+      "reason": "军事冲突 · 财经来源 · 吉赞港遇袭1死2伤 · 偏空"
+    },
+    {
+      "title": "Strategy披露上周买入1500枚比特币",
+      "label": "微策略增持1500枚",
+      "summary": "12月14日至20日花费约6830万美元，均价45551美元，持仓增至85.5万枚。购币资金来自出售普通股，披露时买入已完成。",
+      "source": "美国证监会 · 8-K",
+      "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm",
+      "kind": "监管受理",
+      "time": 1797858015000,
+      "bias": 1,
+      "score": 33,
+      "importance": 38,
+      "reliability": 100,
+      "impact": 28,
+      "reason": "机构配置 · 一手机构域名 · 微策略增持1500枚 · 偏多"
+    },
+    {
+      "title": "伊拉克总理确认南部车辆遭无人机空袭",
+      "label": "伊南部遭无人机空袭",
+      "summary": "伊方确认袭击，现场发现4具遗体。《华盛顿邮报》随后引述美国官员称系美军行动，伊方未指认。若冲突扩大，能源运输成本和避险需求可能上升。",
+      "source": "路透社",
+      "link": "https://www.reuters.com/world/iraq-opens-probe-after-four-charred-bodies-found-burned-vehicle-2026-12-21/",
+      "kind": "媒体发稿",
+      "time": 1797875950000,
+      "bias": -1,
+      "score": 82,
+      "importance": 94,
+      "reliability": 90,
+      "impact": 88,
+      "reason": "军事冲突 · 财经来源 · 冲突或灾害影响风险偏好 · 偏空"
+    },
+    {
+      "title": "美国2年期国债收益率升至4.86%，10年期升至5.02%",
+      "label": "两年美债升5基点",
+      "summary": "两年期比周五升5基点，十年期升4基点。持有现金和短债的收益更有吸引力，BTC在数据发布后一小时却反弹0.54%。",
+      "source": "美国财政部",
+      "link": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_t",
+      "kind": "数据发布",
+      "time": 1797886140000,
+      "bias": -1,
+      "score": 47,
+      "importance": 52,
+      "reliability": 100,
+      "impact": 42,
+      "reason": "跨市场 · 一手机构域名 · 两年美债升5基点 · 偏空"
+    },
+    {
+      "title": "纳指连续四天收涨，BTC未跟涨",
+      "label": "纳指涨0.52%币价背离",
+      "summary": "纳指综合收于25017.28点。按周五到周一美股收盘同步比较，BTC回落2.11%，科技股回暖未带动BTC。",
+      "source": "路透社",
+      "link": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/",
+      "kind": "美股收盘",
+      "time": 1797886800000,
+      "bias": -1,
+      "score": 42,
+      "importance": 52,
+      "reliability": 90,
+      "impact": 42,
+      "reason": "跨市场 · 财经来源 · 纳指涨0.52%币价背离 · 偏空"
+    },
+    {
+      "title": "币安BTC现货主动卖出额超过主动买入额6226万USDT",
+      "label": "币安净主动卖出6226万",
+      "summary": "主动买卖差从前一天的正839万转为负6226万USDT，BTC同期跌3.00%。这里只统计币安BTC/USDT已成交订单。",
+      "source": "币安现货",
+      "link": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=150",
+      "kind": "日线截止",
+      "time": 1797897599000,
+      "bias": -1,
+      "score": 28,
+      "importance": 52,
+      "reliability": 60,
+      "impact": 42,
+      "reason": "资金动向 · 待复核来源 · 币安净主动卖出6226万 · 偏空"
+    },
+    {
+      "title": "联邦基金远月隐含利率一周上升12.5基点",
+      "label": "远月利率周升12.5基点",
+      "summary": "ZQZ27收于95.300，隐含2027年12月平均有效利率4.700%，单日升4.5基点。资金成本预期上移，但短端会议概率未同步上升。图上取UTC日界，非公布时点。",
+      "source": "Yahoo Finance · CBOT",
+      "link": "https://query1.finance.yahoo.com/v8/finance/chart/ZQZ27.CBT?range=6mo&interval=1d",
+      "kind": "日终观察",
+      "time": 1797897600000,
+      "bias": -1,
+      "score": 44,
+      "importance": 76,
+      "reliability": 60,
+      "impact": 72,
+      "reason": "美国利率 · 待复核来源 · 政策路径影响融资成本 · 偏空"
+    },
+    {
+      "title": "韩国Bitmax拟减持全部551.5枚比特币",
+      "label": "韩企拟卖551.5枚BTC",
+      "summary": "据CoinDesk报道，Bitmax披露计划在12月21日至31日将所持551.5枚比特币分批换为USDT。计划已披露，成交进度未确认。图示为报道时间。",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+      "kind": "披露后报道",
+      "time": 1797926100000,
+      "stamp": 1797987986000,
+      "bias": -1,
+      "score": 20,
+      "reliability": 60,
+      "importance": 38,
+      "impact": 28,
+      "reason": "潜在供应增加，分批出售计划不等于已成交。"
+    },
+    {
+      "title": "美国现货BTC ETF周一净流出2.166亿美元",
+      "label": "周一ETF重回净流出",
+      "summary": "Farside汇总显示，12月21日美国现货比特币ETF净流出2.166亿美元，其中IBIT和FBTC合计流出2.028亿美元。周二仍有基金未报。时间为完整数据的报道时刻。",
+      "source": "Crypto Watch Desk",
+      "link": "https://cryptowatchdesk.com/news/etf-desk-dec-21-bitcoin-etfs-216-million-outflow-ether-three-day-inflow-streak",
+      "kind": "完整数据报道",
+      "time": 1797941220000,
+      "stamp": 1797987986000,
+      "bias": -1,
+      "score": 31,
+      "reliability": 60,
+      "importance": 54,
+      "impact": 48,
+      "reason": "基金净赎回削弱现货需求，已核对全市场合计。"
+    },
+    {
+      "title": "美国消费者信心跌至92.2，未来一年通胀预期连降三个月",
+      "label": "美消费者信心降至92.2",
+      "summary": "美国谘商会12月消费者信心指数从修正后的102.4降至92.2。就业担忧加重，增长放缓可能压低利率预期，也可能令投资者减少风险资产。",
+      "source": "美国谘商会",
+      "link": "https://www.conference-board.org/topics/consumer-confidence/",
+      "kind": "数据公布",
+      "time": 1797951600000,
+      "stamp": 1797987986000,
+      "bias": 0,
+      "score": 28,
+      "reliability": 60,
+      "importance": 52,
+      "impact": 42,
+      "reason": "增长与融资成本可能向相反方向影响风险资产。"
+    },
+    {
+      "title": "中东战争波及能源运输，伊方称4艘油轮起火",
+      "label": "伊方称4艘油轮起火",
+      "summary": "胡塞武装称袭击沙特能源设施，伊朗革命卫队称4艘油轮在霍尔木兹海峡起火。布伦特原油当日收涨3.6%至93.90美元，能源成本上升可能推高通胀。时间为路透收盘稿更新。",
+      "source": "路透社 · MarketScreener",
+      "link": "https://www.marketscreener.com/news/oil-prices-up-more-than-3-on-escalating-middle-east-attacks-ce7959dad889f32c",
+      "kind": "报道更新",
+      "time": 1797972840000,
+      "stamp": 1797987986000,
+      "bias": -1,
+      "score": 55,
+      "reliability": 60,
+      "importance": 94,
+      "impact": 88,
+      "reason": "航运受扰可能推高油价和通胀，起火数量为伊方说法。"
+    },
+    {
+      "title": "纳指收跌1.08%，美国众院通过芯片出口管制法案后科技股走弱",
+      "label": "芯片限制担忧拖累纳指",
+      "summary": "美国众议院通过芯片出口管制法案，白宫尚未表明是否签署。纳斯达克综合指数收于24745.98点，比前一交易日下跌1.08%。时间为美股收盘。",
+      "source": "纳指 · Yahoo Finance",
+      "link": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=6mo&interval=1d",
+      "kind": "美股收盘",
+      "time": 1797973200000,
+      "stamp": 1797987986000,
+      "bias": -1,
+      "score": 20,
+      "reliability": 60,
+      "importance": 38,
+      "impact": 28,
+      "reason": "科技股风险偏好走弱，向比特币的传导并不稳定。"
+    },
+    {
+      "title": "特朗普称暂无立即对伊朗采取新军事行动的计划",
+      "label": "美称暂无对伊新行动计划",
+      "summary": "特朗普与以色列总理会面后称，暂无立即对伊朗采取新军事行动的计划。该表态没有承诺停火，油运风险仍在。时间为媒体报道时刻。",
+      "source": "Fox News",
+      "link": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
+      "kind": "会后表态报道",
+      "time": 1797978801000,
+      "stamp": 1797987986000,
+      "bias": 0,
+      "score": 6,
+      "reliability": 60,
+      "importance": 12,
+      "impact": 8,
+      "reason": "口头表态，未确认军事部署改变。"
+    },
+    {
+      "title": "币安BTC现货主动买入额反超卖出额4039万USDT",
+      "label": "主动买盘转正4039万",
+      "summary": "12月22日UTC日线，币安BTC/USDT现货主动买卖差从负6226万转为正4039万USDT。仅统计这一个交易对的成交，不代表外部资金流入。",
+      "source": "币安现货",
+      "link": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1797811200000&limit=2",
+      "kind": "日线截止",
+      "time": 1797983999999,
+      "stamp": 1797987986000,
+      "bias": 1,
+      "score": 20,
+      "reliability": 60,
+      "importance": 38,
+      "impact": 28,
+      "reason": "单一交易所的主动买盘转强，全市场持续性待观察。"
+    }
+  ],
+  "macro": {
+    "rate": [
+      [
+        "2026-12-23",
+        4.125
+      ]
+    ],
+    "dxy": [
+      [
+        "2026-12-22",
+        106.12
+      ]
+    ],
+    "y2": [
+      [
+        "2026-12-22",
+        4.85
+      ]
+    ],
+    "wal": [
+      [
+        "2026-12-16",
+        6749679
+      ]
+    ],
+    "etf": [
+      [
+        "2026-12-21",
+        -216.6
+      ]
+    ],
+    "jan": [
+      [
+        "2026-12-22",
+        82.7
+      ]
+    ],
+    "zq": [
+      [
+        "2026-12-22",
+        4.695,
+        "ZQZ27"
+      ]
+    ],
+    "watch": [
+      [
+        "2026-12-23",
+        "2027-01-27",
+        null,
+        null,
+        82.7,
+        "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html"
+      ],
+      [
+        "2026-12-23",
+        "2027-03-17",
+        null,
+        null,
+        null,
+        "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool"
+      ],
+      [
+        "2026-12-23",
+        "2027-04-28",
+        null,
+        null,
+        null,
+        "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool"
+      ],
+      [
+        "2026-12-23",
+        "2027-06-09",
+        null,
+        null,
+        null,
+        "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool"
+      ],
+      [
+        "2026-12-23",
+        "2027-07-28",
+        null,
+        null,
+        null,
+        "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool"
+      ],
+      [
+        "2026-12-23",
+        "2027-09-15",
+        null,
+        null,
+        null,
+        "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool"
+      ],
+      [
+        "2026-12-23",
+        "2027-10-27",
+        null,
+        null,
+        null,
+        "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool"
+      ],
+      [
+        "2026-12-23",
+        "2027-11-17",
+        null,
+        null,
+        null,
+        "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool"
+      ]
+    ],
+    "futures": [
+      [
+        "2026-12-23",
+        "2027-01-27",
+        0,
+        14.2,
+        85.8,
+        "https://www.investing.com/central-banks/fed-rate-monitor"
+      ],
+      [
+        "2026-12-23",
+        "2027-03-17",
+        0,
+        3.6,
+        96.4,
+        "https://www.investing.com/central-banks/fed-rate-monitor"
+      ],
+      [
+        "2026-12-23",
+        "2027-04-28",
+        0,
+        2.4,
+        97.6,
+        "https://www.investing.com/central-banks/fed-rate-monitor"
+      ],
+      [
+        "2026-12-23",
+        "2027-06-09",
+        0,
+        1.4,
+        98.6,
+        "https://www.investing.com/central-banks/fed-rate-monitor"
+      ],
+      [
+        "2026-12-23",
+        "2027-07-28",
+        null,
+        1.3,
+        98.8,
+        "https://www.investing.com/central-banks/fed-rate-monitor"
+      ],
+      [
+        "2026-12-23",
+        "2027-09-15",
+        0,
+        1.4,
+        98.6,
+        "https://www.investing.com/central-banks/fed-rate-monitor"
+      ],
+      [
+        "2026-12-23",
+        "2027-10-27",
+        0,
+        1.3,
+        98.7,
+        "https://www.investing.com/central-banks/fed-rate-monitor"
+      ],
+      [
+        "2026-12-23",
+        "2027-11-17",
+        0.5,
+        5,
+        94.6,
+        "https://www.investing.com/central-banks/fed-rate-monitor"
+      ]
+    ]
+  }
+}
