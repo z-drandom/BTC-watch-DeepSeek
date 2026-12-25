@@ -1,6 +1,6 @@
-# BS Look Look
+# BTC watch Google
 
-[打开看盘页](https://z-drandom.github.io/btc-watch/) · [直接进入新闻模式](https://z-drandom.github.io/btc-watch/?mode=news)
+[打开看盘页](https://z-drandom.github.io/BTC-watch-Google/) · [直接进入新闻模式](https://z-drandom.github.io/BTC-watch-Google/?mode=news)
 
 BTCUSDT 永续合约多周期行情、宏观指标叠加和新闻事件复盘。手机外屏默认新闻模式，平板和电脑默认多窗口。点「新闻」可切换。
 
